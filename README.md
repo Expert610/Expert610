@@ -2,7 +2,7 @@
 
 🎓 Data Science | 🛡️ Power BI Specialist | 🧠 Data analyst | Python Programming | Microsoft Excel| AI/ML | SQL 
 
-I'm currently pursuing my **Bachelor's in Computer Science** and have a strong passion for **Data Science**, especially in **Data Analysis and AI/ML**. I love working on small but meaningful projects that improve my skills, from Data Insights  to Dashboard and Model Prediction .
+I'm Graduate in**Computer Science** and have a strong passion for **Data Science**, especially in **Data Analysis and AI/ML**. I love working on small but meaningful projects that improve my skills, from Data Insights  to Dashboard and Model Prediction .
 
 ---
 
