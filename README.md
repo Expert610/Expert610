@@ -1,27 +1,66 @@
-# 💫 About Me:
-# 👋 Hi, I'm Muhammad Yasir<br><br>🎓 Data Science | 🛡️ Power BI Specialist | 🧠 Data analyst | Python Programming | Microsoft Excel| AI/ML | SQL <br><br>I'm Graduate in**Computer Science** and have a strong passion for **Data Science**, especially in **Data Analysis and AI/ML**. I love working on small but meaningful projects that improve my skills, from Data Insights  to Dashboard and Model Prediction .<br><br>---<br><br>## 💡 What I Do<br><br>- 🔐 Learning**Python Programming** & **Data Science**<br>- 🖥️ Building Projects using **Python**, **Power BI**, **Microsoft Excel** and **Data Science**<br>- 🌐 Creating Dashboard,Apps, and Models using **python**, **Power BI**, **Microsoft Excel** ,**SQL**<br>- 🧪 Exploring **Data Science**, **Data analysis**, and **AI/Machine Learning**<br>- 🧰 Automating tasks and building productivity Dashboard <br>- 🎮 Gaming tactics enthusiast — playstyle **Rusher**<br><br>---<br><br>## 🔧 Tools & Technologies<br><br>- **Languages**: Python,R, M,Dax.<br>- **Databases**: SQLite, SQL Server, Firebase, dataLake.<br>- **Tools**: VS Code, GitHub, Power BI, MS Excel, Google Analytics.<br>- **OS**: Windows.<br><br>---<br><br>## 📂 Projects<br><br>Here are a few projects I’ve worked on:<br><br>| Project | Description | Tech |<br>|--------|-------------|------|<br><br>💬 LAN ChatBot | A Python-based LAN chatbot with GUI & backend | Python, Socket, Tkinter.<br><br>🗝️ Sales Dashboard | Power BI | Superstore Dataset .<br><br>🔒 Car Price Prediction Model | Data Science | Python | Numpy | seaborn | Matplotlib.<br><br>🔗  Customers Churn Dashboard| Data analytics | Fictional Dataset | Power BI | Dax | EDA .<br><br>📊 Hr analytics Report| Power bi | Python | Excel.<br><br>🧮 Gases Pollution Prediction model| Python | Seaborn | pandas<br><br>> ✅ Check my GitHub repositories for code, demos, and docs.<br><br>---<br><br>## 📫 Let's Connect<br><br>- 🌐 GitHub: [github.com/Expert610](https://github.com/Expert610)<br>- 📧 Email: yaisikhan111@gmal.com<br>- 🎥 Phone No: 03400462508<br>- 💼 LinkedIn: [MY Profile](https://linkedin.com/in/muhammad-yasir-a63146297)<br><br>---<br><br>## 🚀 Goals<br><br>- 🔄 Contribute to open-source Projects<br>- 📚 Publish mini projects and learning guides<br>- 🎓 Complete certifications like **Data Analyst**, **Sql**, or **Data scientist**<br>- 🤖 Build AI-integrated  Dashboard <br><br>---<br><br>_“Keep learning, keep building — one project at a time.”_<br>
+# Muhammad Yasir (Expert610)
 
+**Data Analyst / Data Science** · **Power BI** · **Python** · **SQL** · **Excel**  
+I turn raw data into clear insights and decision-ready dashboards—focused on measurable outcomes and clean, reproducible analysis.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https:\\www.linkedin.com/in/muhammad-yasir-a63146297) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Muhammad Yasir) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yaisikhan111@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Expert610&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Expert610&theme=shadow_blue&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Expert610&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Expert610&theme=prussian&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Expert610&limit=5&theme=dark&combine_all_yearly_contributions=true)
+**Open to:** Data Analyst · BI / Power BI · Junior Data Scientist roles  
+**LinkedIn:** https://www.linkedin.com/in/muhammad-yasir-a63146297  
+**Email:** yaisikhan111@gmail.com  
+**Location:** Pakistan
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Expert610&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Core strengths
+- **Power BI & DAX:** KPI dashboards, interactive reports, drilldowns, data modeling (star schema)
+- **Data analysis with Python:** cleaning, EDA, visualization, notebook/report automation
+- **SQL & Excel:** queries, validation, reporting workflows, business-friendly outputs
+
+---
+
+## Featured projects
+### 1) Power BI Dashboard — [Global Inflation Analysis ](https://github.com/Expert610/Power-BI-Inflation-Analysis--Journeying-Through-Global-Economic-Terrain.git)
+**Goal:** global inflation trends from 1980 to 2024.
+**Highlights:**
+- Country Page: Top 5 highest and lowest inflation countries.
+- Time Page: Decade-wise inflation trends and distribution categories.
+- Region Page: Regional comparisons of inflation.
+- Summary Page: Key KPIs (average, median, volatility).
+
+**Tech:** Power BI · DAX · Power Query · SQL · Excel
+
+### 2) Python Data Science — [SMS Spam Detection using Deep Learning](https://github.com/Expert610/Sapience_internship_week04.git)
+**Goal:** The model classifies SMS messages as ham (non-spam) or spam based on text preprocessing and supervised learning. 
+**Highlights:**
+- Evaluation Metrics
+    ✅ Accuracy: 96.14%
+    🎯 Precision (Spam): 1.00
+    📢 Recall (Spam): 0.71
+    ⚖️ F1-Score (Spam): 0.83
+
+**Tech:** Python · pandas · NumPy · NLTK · Keras · matplotlib/seaborn · Jupyter
+
+### 3) SQL Case Study — [Sakila SQL Analysis](https://github.com/Expert610/Sakila_db_data_analysis.git)
+**Goal:** The goal of this project is to explore database analysis techniques, improve SQL skills, and gain insights from real-world structured data.  
+**Highlights:**
+- Used **CTEs, joins, window functions**.
+- Structured queries for readability and performance
+- Analyzing customer and rental trends
+- Practicing subqueries, views, and analytical functions
+
+**Tech:** SQL · MySQL
+
+---
+
+## Tech stack
+- **Languages:** Python, SQL  
+- **BI:** Power BI (DAX, Power Query)  
+- **Data:** pandas, NumPy, Matplotlib, Scikit-learn, Scipy, Keras, Pytorch 
+- **Tools:** Excel, Git/GitHub, Figma, Azure/AWS.
+
+---
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/muhammad-yasir-a63146297  
+- Email: yaisikhan111@gmail.com
+
+<sub>Last updated: 2026-04-01</sub>
