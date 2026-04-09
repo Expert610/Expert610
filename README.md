@@ -5,6 +5,7 @@ I turn raw data into clear insights and decision-ready dashboards—focused on m
 
 **Open to:** Data Analyst · BI / Power BI · Junior Data Scientist roles  
 **LinkedIn:** https://www.linkedin.com/in/muhammad-yasir-a63146297  
+**Personal Website:**https://muhammadyasir.me/
 **Email:** yaisikhan111@gmail.com  
 **Location:** Pakistan
 
